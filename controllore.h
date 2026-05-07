@@ -47,6 +47,14 @@ public:
     void Reset();
     /// @}
 
+    /// @name SETTERS
+    /// @{
+    void ATTIVA();
+    void DISATTIVA();
+    bool getSTATO();
+    void setTarget(float target);
+    /// @}
+
 
     /// @name DEBUG and SERIALIZATION
     /// @{

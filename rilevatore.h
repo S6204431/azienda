@@ -44,6 +44,12 @@ public:
     void Reset();
     /// @}
 
+    /// @name SETTERS/GETTERS
+    /// @{
+    void setFREQUENCY(float freq);
+    float getFREQUENCY();
+    /// @}
+
 
     /// @name DEBUG and SERIALIZATION
     /// @{

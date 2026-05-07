@@ -47,6 +47,10 @@ public:
     void Reset();
     /// @}
 
+    /// @name SETTERS/GETTERS
+    /// @{
+    char* getNOME();
+    /// @}
 
     /// @name DEBUG and SERIALIZATION
     /// @{

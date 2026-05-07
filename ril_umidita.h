@@ -44,6 +44,11 @@ public:
     void Reset();
     /// @}
 
+    /// @name SETTERS/GETTERS
+    /// @{
+    float getUmidity();
+    /// @}
+
     /// @name DEBUG and SERIALIZATION
     /// @{
     void ErrorMessage(const char *string);

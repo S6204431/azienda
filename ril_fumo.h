@@ -44,6 +44,12 @@ public:
     void Reset();
     /// @}
 
+    /// @name SETTERS/GETTERS
+    /// @{
+    bool getFUMO();
+    
+    /// @}
+
     /// @name DEBUG and SERIALIZATION
     /// @{
     void ErrorMessage(const char *string);

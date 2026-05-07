@@ -45,6 +45,11 @@ public:
     void Reset();
     /// @}
 
+    /// @name SETTERS/GETTERS
+    /// @{
+    void setID(int id);
+    int getID();
+    /// @}
 
     /// @name DEBUG and SERIALIZATION
     /// @{
