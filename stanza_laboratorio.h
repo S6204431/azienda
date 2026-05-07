@@ -1,5 +1,5 @@
-/*! \file stanza_llaboratorio.h
-    \brief Declaration of the class stanza_llaboratorio
+/*! \file stanza_laboratorio.h
+    \brief Declaration of the class stanza_laboratorio
 	\author Alessandro Passaggio
 */
 #include "stanza.h"
@@ -17,8 +17,8 @@
 
 using namespace std;
 
-/// @class stanza_llaboratorio
-/// @brief to manage a generico object with a stanza_llaboratorio
+/// @class stanza_laboratorio
+/// @brief to manage a generico object with a stanza_laboratorio
 class stanza_laboratorio : public stanza
 {
 private:

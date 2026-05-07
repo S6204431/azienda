@@ -21,7 +21,7 @@ public:
     /// @name CONSTRUCTORS / DESTRUCTOR
     /// @{
     contr_antincendio();
-    contr_antincendio(int id, float target);
+    contr_antincendio(bool attivazione, bool stato, bool disattivazione, float target);
     contr_antincendio(const contr_antincendio &r);
 
     ~contr_antincendio();

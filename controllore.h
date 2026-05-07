@@ -26,7 +26,7 @@ public:
     /// @name CONSTRUCTORS / DESTRUCTOR
     /// @{
     controllore();
-    controllore(bool attivazione, bool stato, bool disattivazione);
+    controllore(bool attivazione, bool stato, bool disattivazione, float target);
     controllore(const controllore &r);
 
     ~controllore();

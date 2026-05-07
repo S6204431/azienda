@@ -21,7 +21,7 @@ public:
     /// @name CONSTRUCTORS / DESTRUCTOR
     /// @{
     contr_condizionamento();
-    contr_condizionamento(int id, float target);
+    contr_condizionamento(bool attivazione, bool stato, bool disattivazione, float target);
     contr_condizionamento(const contr_condizionamento &r);
 
     ~contr_condizionamento();

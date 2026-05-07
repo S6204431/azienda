@@ -21,7 +21,7 @@ public:
     /// @name CONSTRUCTORS / DESTRUCTOR
     /// @{
     contr_acqua();
-    contr_acqua(int id, float target);
+    contr_acqua(bool attivazione, bool stato, bool disattivazione, float target);
     contr_acqua(const contr_acqua &r);
 
     ~contr_acqua();
